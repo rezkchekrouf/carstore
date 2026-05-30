@@ -1,0 +1,9 @@
+{
+  "short_name": "Hyundai Maroc",
+  "name": "Hyundai Maroc — Mini Marché en Ligne",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#003D7C",
+  "background_color": "#ffffff"
+}
